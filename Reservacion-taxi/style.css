@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+}
+
+/* Fondo */
+.hero {
+    min-height: 100vh;
+    background-image: url("assets/fondotaxi.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.overlay {
+    min-height: 100vh;
+    background: rgba(0,0,0,0.55);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+/* Título */
+h1 {
+    color: #ffc107;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+/* Card */
+.form-card {
+    background: rgba(0,0,0,0.85);
+    padding: 2rem;
+    width: 700px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Filas */
+.fila {
+    display: flex;
+    gap: 1rem;
+}
+
+/* Campos */
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    flex: 1;
+}
+
+label {
+    font-size: 0.75rem;
+    color: #fff;
+    font-weight: 600;
+}
+
+/* Inputs */
+input,
+select {
+    padding: 0.6rem;
+    border-radius: 4px;
+    border: none;
+    font-size: 0.9rem;
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+/* Botón */
+.btn {
+    margin-top: 1rem;
+    padding: 0.8rem;
+    background-color: #ffc107;
+    color: #000;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background-color: #e6ad00;
+}

@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #fdecef;
+}
+
+/* CENTRADO GENERAL */
+main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* TARJETA */
+.contenedor {
+    width: 100%;
+    max-width: 520px;
+}
+
+form {
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+/* TÍTULO */
+h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 0.5rem;
+}
+
+/* INPUTS + SELECT + TEXTAREA */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.8rem 0.9rem;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    background-color: #ffffff;
+    color: #374151;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #9ca3af;
+}
+
+/* FILA CATEGORY + TAGS */
+.fila {
+    display: flex;
+    gap: 1rem;
+}
+
+.fila select {
+    flex: 1;
+}
+
+/* TEXTAREA */
+textarea {
+    min-height: 120px;
+    resize: none;
+}
+
+/* ACCIONES */
+.acciones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+/* BOTÓN CREAR */
+.btn-crear {
+    background: #ec407a;
+    color: #ffffff;
+    border: none;
+    padding: 0.7rem 1.6rem;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6px 14px rgba(236,64,122,0.35);
+}
+
+.btn-crear:hover {
+    background: #e91e63;
+}
+
+/* BOTÓN CANCELAR */
+.btn-cancelar {
+    background: #f1f5f9;
+    color: #64748b;
+    border: none;
+    padding: 0.7rem 1.4rem;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.btn-cancelar:hover {
+    background: #e5e7eb;
+}

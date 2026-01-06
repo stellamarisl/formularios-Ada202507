@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background-color: #eef3f8;
+}
+
+/* Centrado general */
+main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    padding: 2rem;
+}
+
+/* Tarjeta */
+.login-form {
+    background-color: #ffffff;
+    padding: 3rem 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* Textos */
+.login-form h2 {
+    margin-bottom: 0.8rem;
+    color: #374151;
+}
+
+.descripcion {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin-bottom: 4rem;
+}
+
+/* Inputs */
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+    margin-top: 1rem;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 0.7rem 0.8rem;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 0.9rem;
+}
+
+/* Remember + forgot */
+.forgot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.forgot a {
+    text-decoration: none;
+    color: #3b82f6;
+}
+
+/* Botones */
+.btn-login {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #4f8edc;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.btn-login:hover {
+    background-color: #3b76c4;
+}
+
+.btn-sign {
+    font-size: 0.8rem;
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+

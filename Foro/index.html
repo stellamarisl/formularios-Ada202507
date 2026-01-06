@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Create Topic</title>
+</head>
+<body>
+    <main>
+    <section class="contenedor">
+        <form action="foro">
+            <h2>Create a new Topic</h2>
+            <!-- Título -->
+            <input
+                type="text"
+                name="titulo"
+                placeholder="Type title, or paste a link here"
+            />
+            <!-- Category + Tags -->
+            <div class="fila">
+                <select name="category">
+                    <option value="" disabled selected>Category</option>
+                    <option value="General">General</option>
+                    <option value="Design">Design</option>
+                    <option value="Development">Development</option>
+                    <option value="Support">Support</option>
+                </select>
+
+                <select name="tags">
+                    <option value="" disabled selected>Tags</option>
+                    <option value="HTML">HTML</option>
+                    <option value="CSS">CSS</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="React">React</option>
+                    <option value="UX/UI">UX/UI</option>
+                </select>
+            </div>
+
+            <!-- Descripción -->
+            <textarea name="description" placeholder="Enter your description here"></textarea>
+
+            <!-- Botones -->
+            <div class="acciones">
+                <button type="submit" class="btn-crear">
+                    + Create Topic
+                </button>
+                <button type="button" class="btn-cancelar">
+                    Cancel
+                </button>
+            </div>
+
+        </form>
+    </section>
+</main>
+
+</body>
+</html>

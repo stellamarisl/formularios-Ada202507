@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Reservacion-HotelII</title>
+</head>
+<body>
+    <section class="portada">
+        <div class="overlay">
+            <form class="card">
+                <div class="campo">
+                    <label>Destination</label>
+                    <input type="text" placeholder="Country, ZIP, city...">
+                </div>
+                <div class="campo">
+                    <label>Check in</label>
+                    <input
+                        type="date">
+                        
+                </div>
+                <div class="campo">
+                    <label>Check out></label>
+                    <input type="date">
+                </div>
+                <div class="campo">
+                    <label>Guests</label>
+                        <select id="GT" name="guests">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                        </select>
+                </div>    
+                    <button type="submit" class="btn">
+                        Check availability
+                    </button>
+            </form>
+        </div>
+    </section>
+</body>
+</html>

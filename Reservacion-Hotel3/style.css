@@ -1,0 +1,99 @@
+body {
+    font-family: system-ui, sans-serif;
+    background: #eef3f8;
+}
+
+.fondo {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    background: white;
+    width: 900px;
+    border-radius: 10px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+/* HEADER */
+.modal-header {
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* BODY */
+.modal-body {
+    display: flex;
+    padding: 2rem;
+    gap: 2rem;
+}
+
+.formulario {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.resumen {
+    flex: 1;
+    font-size: 0.9rem;
+}
+
+/* FILAS */
+.fila {
+    display: flex;
+    gap: 1rem;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+input, select {
+    padding: 0.6rem;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+}
+
+/* RADIO */
+.radio {
+    display: flex;
+    gap: 1.5rem;
+    font-size: 0.85rem;
+}
+
+/* FOOTER */
+.modal-footer {
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+button {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button.primary {
+    background: #2563eb;
+}

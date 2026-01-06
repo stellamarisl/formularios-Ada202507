@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: system-ui, sans-serif;
+}
+
+/* portada */
+.portada {
+    min-height: 100vh;
+    background-image: url("assets/arco.jpg"); 
+    background-size: cover;
+    background-position: center;
+}
+/*overlay*/
+.overlay {
+    min-height: 100vh;
+    background-color: rgba(0, 0, 0, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/*card*/
+.card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-end;
+    gap: 1.5rem;
+}
+/*campo*/
+.campo{
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 0 1rem;
+}
+/*Linea vertical entre campos*/
+.campo:not(:first-child){
+    border-left: 1px solid #e5e5e5;
+}
+.campo label{
+    font-size: 0.75rem;
+    color: #ff077b;
+    font-weight: 600;
+}
+.campo input,
+.campo select {
+    border: none;
+    border-bottom: 1px solid #ddd;
+    padding: 0.4rem;
+    font-size: 0.9rem;
+}
+/*boton*/
+.btn {
+    background-color: #ff007a;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.4rem;
+    border-radius: 4px;
+    cursor: pointer;
+}

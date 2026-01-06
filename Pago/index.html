@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pago</title>
+</head>
+<body>
+    <!--¡Es momento de pagar! para ello necesitaremos los datos de una tarjeta para que puedan realizar la compra.
+Crearemos un formulario con los siguientes datos:
+Número de tarjeta de crédito
+Nombre completo del titular
+Selector del mes en números
+Input del año en números (no puede ser menor al año actual y no puede ser mayor a 10 años del año actual)
+CCV (código de seguridad) que debe ser de tipo password
+Botón de pagar
+No es necesario agregarles estilos-->
+<main>
+    <section>
+        <form action="pago" method="post">
+            <label for="numero">Numero de tarjeta de credito
+                <input
+                id="text"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]{16}"
+                maxlength="16"
+                placeholder="1234123412341234">
+            </label>
+            <!--Titular-->
+            <label for="titular">Nombre y Apellido
+                <input
+                id="titular"
+                type="text"
+                name="nombre"
+                placeholder="Nombre y Apellido completo">
+            </label>
+            <!--Mes-->
+                <label for="mes">Mes</label>
+                <select id="mes" name="mes">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                </select>
+            <!--Año-->
+            <label for="anio">Año
+                <input
+                id="anio"
+                type="number"
+                name="anio"
+                min="2026"
+                max="2036"
+                placeholder="">
+            </label>
+            <!--CVV-->
+            <label for="cvv">Codigo de Seguridad
+                <input
+                id="cvv"
+                type="password"
+                name="cvv"
+                placeholder="****"
+                minlength="4"
+                maxlength="4">
+            </label>
+            <!-- Botón -->
+            <button type="submit">Pagar</button>
+        </form>
+    </section>
+</main>
+</body>
+</html>
